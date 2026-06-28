@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de um Estudante de Ciência da Computação na UFMG">
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <title>My Portfolio</title>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <a href="https://ijunior.com.br/" target="_blank" class="logo-link">
+        <img class="logo" src="assets/logo.png" alt="Logo da iJúnior">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- INÍCIO -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h2 class="hero-subtitle">MY PORTFOLIO</h2>
+            <h1>Emmanuel</h1>
+            <p>Estudante de Ciência da Computação na UFMG.<br>Programa Trainee iJúnior 2026/1.</p>
+            
+            <div class="hero-buttons">
+                <a href="#contato" class="btn btn-primary">
+                    Entrar em Contato
+                    
+                </a>
+                <a href="#projetos" class="btn btn-secondary">Ver Projetos</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- SOBRE MIM -->
+        <section id="sobre" class="about">
+            <h2>Sobre Mim</h2>
+            <div class="about-content">
+                <p>Saudações! Meu nome é Emmanuel, sou estudante de Ciência da Computação na UFMG e atualmente participo do Programa de Trainee da iJúnior (a melhor empresa júnior do Brasil). Tenho interesse em programação, empreendedorismo e vivo constantemente entre o terror e o fascínio pela inteligência artificial. Este portfólio foi desenvolvido como parte do meu processo trainee e estudos em HTML/CSS.</p>
+            </div>
+        </section>
+
+        <!-- PROJETOS / TRABALHOS -->
+        <section id="projetos" class="projects">
+            <h2>Meus Projetos</h2>
+            <p class="section-description">Aqui estão alguns dos projetos que desenvolvi recentemente:</p>
+            
+            <div class="projects-grid">
+                <!-- Card 1 -->
+                <article class="project-card">
+                    <img src="assets/space.png" alt="Space Station Simulator">
+                    <h3>Space Station Simulator</h3>
+                    <p>Simulador de uma Estação Espacial em C++ com OOP, gerenciamento de energia, tripulação, falhas e reabastecimento.</p>
+                    <span class="tech">C++ • OOP • Simulação</span>
+                </article>
+
+                <article class="project-card">
+                    <img src="assets/minesweeper.png" alt="Minesweeper">
+                    <h3>Minesweeper Simulator</h3>
+                    <p>Implementação em C de um solucionador para o jogo Campo Minado para a disciplina de Introdução à Lógica Computacional.</p>
+                    <span class="tech">C • Lógica Computacional • SAT Solver</span>
+                </article>
+
+                <article class="project-card">
+                    <img src="assets/pokemon.png" alt="Pokemon">
+                    <h3>Slay the Spire versão Pokemon</h3>
+                    <p>Jogo inspirado no Slay the Spire com a temática Pokémon, implementado em C, para a disciplina de Programação e Desenvolvimento de Software I.</p>
+                    <span class="tech">C • Allegro</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="contact">
+            <h2>Contato</h2>
+            <p>Você pode me encontrar aqui:</p>
+
+            <div class="social-links">
+                <a href="https://github.com/emman-us" target="_blank" class="social-btn">
+                    <img src="assets/github-icon.png" alt="GitHub"> GitHub
+                </a>
+                <a href="https://twitter.com/emmanuelfps" target="_blank" class="social-btn">
+                    <img src="assets/twitter-icon.png" alt="Twitter/X"> Twitter
+                </a>
+                <a href="https://instagram.com/emmanuel.bh" target="_blank" class="social-btn">
+                    <img src="assets/instagram-icon.png" alt="Instagram"> Instagram
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Créditos ao Luke Chesser pela imagem (Unsplash). Fonte: Poppins.</p>
+    </footer>
+</body>
+</html>

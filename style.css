@@ -1,0 +1,243 @@
+/* Alias que serão usadas em todo o código */
+:root {
+    --bg-color: #000035f5;                    /* Background color (tom quase preto com azul escuro) */
+    --text-color: rgba(255, 255, 255, 0.9);   /* Cor do texto principal (branco um pouco transparente) */
+    --card-bg: rgba(255, 255, 255, 0.1);      /* Background color dos cards */
+    --border-radius: 20px;                    
+}
+
+* {
+    margin: 0;              
+    padding: 0;             
+    box-sizing: border-box; /* Faz com que padding e border sejam incluídos na largura total */
+}
+
+body {
+    background-color: var(--bg-color);           
+    color: var(--text-color);                    
+    font-family: "Poppins", system-ui; /* Se a Poppins não carregar (por algum motivo) usa a fonte padrão do OS */
+    line-height: 1.6;                            
+}
+
+header {
+    display: flex;                              /* Flexbox */
+    justify-content: space-between;             /* Logo da iJúnior na esquerda e menu na direita */
+    align-items: center;                        /* Centraliza verticalmente */
+    padding: 1.5rem 5%;                         /* Root EM para manter proporções */
+    position: fixed;                            /* Fixa o header no topo */
+    width: 100%;                                
+    z-index: 100;                               /* Garante que o header fique por cima */
+    background: #00001df5;         
+    backdrop-filter: blur(20px);               
+}
+
+html {
+    scroll-padding-top: 100px;   /* Evita que os títulos sejam obstruídos pelo header quando você clica nas seções do menu */
+}
+
+.logo {
+    width: 70px;        
+    height: auto;       /* Altura se ajusta automaticamente para manter proporção */
+}
+
+nav ul {
+    display: flex;                              
+    gap: 2rem;                                  /* Espaço entre cada item do menu */
+    list-style: none;                           /* Remove as bolinhas da lista */
+    background: rgba(255, 255, 255, 0.08);    
+    padding: 0.8rem 1.5rem;                     
+    border-radius: 50px;                        
+}
+
+nav a {
+    color: white;                 
+    text-decoration: none;          /* Remove o sublinhado */
+    font-weight: 500;               /* Peso da fonte (semi-bold) */
+    transition: opacity 0.2s;       /* Hover animation */
+}
+
+/* Efeito ao passar o mouse nos links */
+nav a:hover {
+    opacity: 0.8;   /* Deixa o link um pouco mais transparente */
+}
+
+
+.hero {
+    height: 100vh;                              
+    background-image: url("assets/luke-unsplash.jpg"); 
+    background-size: cover;                     
+    background-position: center;                /* Centraliza a imagem */
+    display: flex;                              
+    align-items: center;                        /* Centraliza verticalmente */
+    justify-content: center;                    /* Centraliza horizontalmente */
+    text-align: center;                         /* Centraliza o texto */
+    padding: 0 5%;                              /* Espaçamento nas laterais */
+}
+
+.hero-content h1 {
+    /* clamp(min, valor desejado, máx) */
+    font-size: clamp(2.5rem, 8vw, 4.5rem);      /* Mantém proporções em qualquer tamanho de tela */
+    margin: 1rem 0;                             
+}
+
+.hero-content p {
+    max-width: 600px;                           /* Largura máxima do parágrafo */
+    margin: 0 auto 2rem;                        /* Centraliza horizontalmente e adiciona margem embaixo */
+    opacity: 0.85;                              
+}
+
+.hero-buttons {
+    display: flex;              /* Botões em uma linha */
+    gap: 1rem;                  
+    justify-content: center;    
+    flex-wrap: wrap;            /* Quebra linha se não couber */
+}
+
+
+.btn {
+    display: inline-flex;               /* Fica na mesma linha */
+    align-items: center;                /* Alinha ícone e texto verticalmente */
+    gap: 0.5rem;                        
+    padding: 0.8rem 1rem;               
+    border-radius: 50px;               
+    text-decoration: none;              /* Remove sublinhado */
+    font-weight: 600;                   
+    transition: all 0.3s ease;          /* Animação  */
+    border: none;                       
+    cursor: pointer;                    /* Muda o cursor para mãozinha (hehe) */
+}
+
+.btn-primary {
+    background-color: white;            
+    color: #030013;                     
+}
+
+.btn-secondary {
+    background: transparent;                    
+    color: white;                               
+    border: 2px solid rgba(255,255,255,0.4);    
+}
+
+.btn:hover {
+    transform: translateY(-3px);                  /* Levanta o botão um pouco */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);    /* Drop shadow */
+}
+
+/* Configurações gerais */
+section {
+    padding: 5rem 5%;   
+}
+
+h2 {
+    font-size: 2.5rem;          /* Tamanho */
+    margin-bottom: 2rem;        /* Espaço embaixo */
+    text-align: center;         /* Centraliza */
+}
+
+.section-description {
+    text-align: center;         
+    max-width: 700px;           
+    margin: 0 auto 3rem;        
+    opacity: 0.8;               
+}
+
+/* Sobre mim */
+.about-content {
+    max-width: 800px;       
+    margin: 0 auto;         
+    text-align: center;     
+}
+
+/* Projetos */
+.projects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    padding: 1rem 0;
+}
+
+.project-card {
+    flex: 1 1 300px;           /* Pode crescer ou diminuir dependendo do espaço disponível, mas tem largura mínima */
+    max-width: 380px;          /* Limita o tamanho máximo */
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);                        /* Levanta o card um pouco (hover) */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);       /* Drop shadow (hover) */
+}
+
+.project-card img {
+    width: 100%;                    /* Imagem ocupa toda a largura do card */
+    border-radius: 12px;            /* Arredonda as bordas */
+    margin-bottom: 1.5rem;          
+    aspect-ratio: 16 / 9;           /* Mantém proporção 16:9 (consistência de tamanho entre imagens) */
+    object-fit: cover;              /* As imagens ficam distorcidas sem isso */
+}
+
+.project-card h3 {
+    margin-bottom: 0.8rem;          
+}
+
+.tech {
+    display: inline-block;                          /* Alinhamento das tags */
+    margin-top: 1rem;                               
+    font-size: 0.85rem;                             
+    background: rgba(4, 0, 255, 0.25);           
+    color: #c6caff;                                 
+    padding: 0.3rem 0.8rem;                        
+    border-radius: 20px;                            
+}
+
+
+.contact {
+    max-width: 700px;       
+    margin: 0 auto;         
+    text-align: center;    
+}
+
+footer {
+    text-align: center;                 
+    padding: 2rem;                      
+    background: #00001df5;        /* Fundo de cor diferente (separação visual) */
+    font-size: 0.9rem;                  
+    opacity: 0.7;                       
+}
+
+/* Redes Sociais */
+.social-links {
+    display: flex;                  
+    flex-wrap: none;                
+    gap: 1.2rem;                    
+    justify-content: center;        
+    margin-top: 2.5rem;       
+          
+}
+
+.social-btn {
+    display: flex;                              
+    align-items: center;                        
+    gap: 0.8rem;                                
+    padding: 1rem 1.8rem;                       
+    background: rgba(255, 255, 255, 0.1);   
+    color: white;                               
+    text-decoration: none;                      
+    border-radius: 50px;                        
+    font-weight: 500;                           
+    transition: all 0.3s ease;    
+              
+}
+
+.social-btn:hover {
+    background: rgba(48, 214, 236, 0.288);         
+    transform: translateY(-4px);                             
+}
+
+.social-btn img {
+    width: 28px;        
+    height: 28px;       
+}
